@@ -1,0 +1,15 @@
+# Octave / MATLAB
+*.asv
+*.m~
+octave-workspace
+
+# Generated outputs (reproducible — regenerated per run)
+logs/
+figures/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
